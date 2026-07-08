@@ -1,0 +1,19 @@
+body{
+    background-color: bisque;
+    text-align: center;
+    
+}
+h1 {
+    color: brown;
+    text-decoration: underline;
+}
+h2 {
+    color: rgba(165, 42, 42, 0.644);
+    text-decoration: underline;
+    
+}
+button {
+    color: bisque;
+    background-color:brown;
+
+}
